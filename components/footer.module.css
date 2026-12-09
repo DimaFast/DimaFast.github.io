@@ -24,6 +24,16 @@
   margin: 0 0 15px;
   list-style: none;
 }
+.footerContacts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.footerContacts svg {
+  flex: none;
+  font-size: 18px;
+  color: var(--green);
+}
 .socialIcons {
   display: flex;
   align-items: center;

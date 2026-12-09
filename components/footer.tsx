@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { MdOutlineMail, MdOutlinePhone, MdOutlinePlace } from 'react-icons/md'
 import { Brand } from '@/components/brand'
 import { SocialIcon } from '@/components/social-icon'
 import { navigation, site, socials } from '@/lib/site'
@@ -12,19 +13,25 @@ export function Footer() {
           <h2>Контакти</h2>
           <ul className={styles.footerContacts}>
             <li>
-              <a href={site.directions}>⌖&nbsp; {site.address}</a>
+              <a href={site.directions}>
+                <MdOutlinePlace aria-hidden="true" /> {site.address}
+              </a>
             </li>
             <li>
-              <a href={`tel:${site.telephone}`}>☎&nbsp; {site.phone}</a>
+              <a href={`tel:${site.telephone}`}>
+                <MdOutlinePhone aria-hidden="true" /> {site.phone}
+              </a>
             </li>
             <li>
-              <a href={`mailto:${site.email}`}>✉&nbsp; {site.email}</a>
+              <a href={`mailto:${site.email}`}>
+                <MdOutlineMail aria-hidden="true" /> {site.email}
+              </a>
             </li>
           </ul>
           <div className={styles.socialIcons}>
             {socials.map(({ label, href, icon }) => (
               <a key={label} href={href} aria-label={label}>
-                <SocialIcon name={icon} size={28} />
+                <SocialIcon name={icon} size={32} />
               </a>
             ))}
           </div>

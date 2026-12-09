@@ -1,12 +1,13 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Brand } from '@/components/brand'
 import { navigation, site, socials } from '@/lib/clinic'
 import styles from './header.module.css'
+import { SocialIcon } from '@/components/social-icon'
+import { MdOutlinePhone } from 'react-icons/md'
 
 export function Header() {
   const pathname = usePathname()
@@ -40,10 +41,10 @@ export function Header() {
         <div className={styles.topBar} inert={scrolled}>
           <div className={`wrap ${styles.topBarInner}`}>
             <a href={`tel:${site.telephone}`}>
-              <Image src="/media/phone.webp" alt="" width={12} height={12} /> {site.phone}
+              <MdOutlinePhone size={16} /> {site.phone}
             </a>
             <a href={socials[3].href} aria-label="Instagram">
-              <Image src="/media/instagram.webp" alt="" width={16} height={16} />
+              <SocialIcon name={'instagram'} size={20} />
             </a>
           </div>
         </div>
