@@ -151,6 +151,7 @@ h3 {
 }
 .button-row {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 16px 25px;
 }

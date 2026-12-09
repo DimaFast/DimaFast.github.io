@@ -109,6 +109,18 @@
   .carouselReviews {
     margin-top: 0;
   }
+  .carouselReviews .carouselViewport {
+    --slides: 1;
+  }
+  .carouselReviews .carouselSlide {
+    padding-inline: 4px;
+  }
+  .carouselReviews .carouselPrev {
+    left: -8px;
+  }
+  .carouselReviews .carouselNext {
+    right: -8px;
+  }
 }
 @media (max-width: 410px) {
   .carouselViewport,
