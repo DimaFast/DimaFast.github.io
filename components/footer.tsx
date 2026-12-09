@@ -1,6 +1,6 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { Brand } from '@/components/brand'
+import { SocialIcon } from '@/components/social-icon'
 import { navigation, site, socials } from '@/lib/site'
 import styles from './footer.module.css'
 
@@ -22,9 +22,9 @@ export function Footer() {
             </li>
           </ul>
           <div className={styles.socialIcons}>
-            {socials.map(({ label, href, image }) => (
+            {socials.map(({ label, href, icon }) => (
               <a key={label} href={href} aria-label={label}>
-                <Image src={`/media/${image}.webp`} width={32} height={32} alt="" />
+                <SocialIcon name={icon} size={28} />
               </a>
             ))}
           </div>

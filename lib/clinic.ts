@@ -1,3 +1,4 @@
+import type { SocialIconName } from '@/components/social-icon'
 export const site = {
   name: 'Медичний центр «Вербена»',
   url: 'https://verbena-med.com.ua',
@@ -21,10 +22,10 @@ export const navigation = [
   { label: 'Контакти', href: '/contacts/' },
 ]
 
-export const socials = [
-  { label: 'Telegram', href: 'https://t.me/+380776700707', image: 'telegram' },
-  { label: 'Viber', href: 'viber://chat?number=%2B380776700707', image: 'viber' },
-  { label: 'WhatsApp', href: 'https://wa.me/380776700707', image: 'whatsapp' },
-  { label: 'Instagram', href: 'https://www.instagram.com/verbena.med/', image: 'instagram' },
-  { label: 'Facebook', href: 'https://www.facebook.com/tanya.piatnitska', image: 'facebook' },
+export const socials: { label: string; href: string; icon: SocialIconName }[] = [
+  { label: 'Telegram', href: 'https://t.me/+380776700707', icon: 'telegram' },
+  { label: 'Viber', href: 'viber://chat?number=%2B380776700707', icon: 'viber' },
+  { label: 'WhatsApp', href: 'https://wa.me/380776700707', icon: 'whatsapp' },
+  { label: 'Instagram', href: 'https://www.instagram.com/verbena.med/', icon: 'instagram' },
+  { label: 'Facebook', href: 'https://www.facebook.com/tanya.piatnitska', icon: 'facebook' },
 ]
