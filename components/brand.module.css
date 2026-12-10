@@ -1,13 +1,12 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
   color: var(--green);
   flex-shrink: 0;
 }
 .brand img {
-  width: 54px;
-  height: 54px;
+  width: 68px;
+  height: 68px;
   object-fit: contain;
 }
 .brand span {

@@ -16,7 +16,7 @@ export function Brand({
       className={`${styles.brand} ${footer ? styles.brandFooter : className}`}
       aria-label={site.name}
     >
-      <Image src="/media/brand-mark.webp" alt="" width={54} height={54} />
+      <Image src="/media/brand-mark.webp" alt="" width={64} height={64} />
       <span>
         <strong>Вербена</strong>
         <small>Медичний центр</small>
