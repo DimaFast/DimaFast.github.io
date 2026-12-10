@@ -21,13 +21,13 @@ export function About({ standalone = false }: { standalone?: boolean }) {
             </div>
             <AppointmentButtons />
           </div>
-          <ResponsiveImage
-            className={styles.aboutTeam}
-            src="/media/verbena-doctors-together.webp"
-            sizes="(max-width: 700px) min(calc(100vw - 36px), 420px), (max-width: 1200px) 45vw, 547px"
-            alt="Тетяна П’ятницька та Анастасія Шендера, лікарки медичного центру «Вербена»"
-          />
         </Reveal>
+        <ResponsiveImage
+          className={styles.aboutTeam}
+          src="/media/verbena-doctors-cutout.webp"
+          sizes="(max-width: 700px) min(calc(100vw - 36px), 420px), min(47vw, 700px)"
+          alt="Тетяна П’ятницька та Анастасія Шендера, лікарки медичного центру «Вербена»"
+        />
         <Reveal className={styles.aboutFacts}>
           <article>
             <h3>Міжнародний досвід</h3>

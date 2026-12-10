@@ -1,4 +1,6 @@
 .aboutSection {
+  position: relative;
+  overflow: hidden;
   padding: 105px 0 55px;
   background: #eeeeeb url('/media/about-center.webp') center top / cover no-repeat;
 }
@@ -32,12 +34,18 @@
   min-height: 57px;
 }
 .aboutTeam {
-  align-self: center;
-  width: 100%;
+  position: absolute;
+  bottom: 130px;
+  right: max(10px, calc(50vw - 690px));
+  width: min(47vw, 700px);
   height: auto;
-  border-radius: 16px;
+  pointer-events: none;
+  /* the photo is cropped at the hips: fade it out behind the fact cards */
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent);
 }
 .aboutFacts {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 30px;
@@ -84,8 +92,10 @@
     min-height: 45px;
   }
   .aboutTeam {
+    position: static;
+    display: block;
     width: min(100%, 420px);
-    margin-inline: auto;
+    margin: 24px auto 0;
   }
   .aboutFacts {
     grid-template-columns: 1fr;

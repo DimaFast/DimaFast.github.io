@@ -11,6 +11,7 @@ const manifest = fileURLToPath(
 
 const imageWidths = {
   'verbena-doctors-together': [280, 320],
+  'verbena-doctors-cutout': [],
   'anastasiia-card': [144, 160, 192],
   'tetiana-card': [144, 160, 192],
   'blog-ultrasound': [144, 160],
